@@ -1,26 +1,26 @@
 import AppError from "./app_error.js";
 
-export class NOTFOUND extends AppError {
+export class NotFoundError extends AppError {
     constructor(message = "NOT_FOUND") {
         super(message, 404)
     }
 }
-export class FORBIDDEN extends AppError {
+export class ForbiddenError extends AppError {
     constructor(message = "FORBIDDEN") {
         super(message, 403)
     }
 }
-export class UNAUTHORIZED extends AppError {
+export class UnauthorizedError extends AppError {
     constructor(message = "UNAUTHORIZED") {
         super(message, 401)
     }
 }
-export class CONFLICT extends AppError {
+export class ConflictError extends AppError {
     constructor(message = "CONFLICT") {
         super(message, 409)
     }
 }
-export class VALIDATION extends AppError {
+export class ValidationError extends AppError {
     constructor(message = "INVALID_INPUT") {
         super(message, 400)
     }
